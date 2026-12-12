@@ -1,0 +1,6 @@
+{
+  "name": "FinSight AI",
+  "description": "Financial command centre and AI analyst for SterlingBridge Retail Group (UK), reporting in GBP (£).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
